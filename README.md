@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Sid 👋
 
-<!--
-**badrisn06/badrisn06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI & Machine Learning student | Building intelligent software and automation**
 
-Here are some ideas to get you started:
+I'm interested in applying AI and software engineering to practical problems — from intelligent agents and workflow automation to useful SaaS products.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm exploring
+
+- AI agents, chatbots and voice-based assistants
+- Business process and workflow automation
+- Applied machine learning and software engineering
+- Product development and SaaS
+
+## Current projects
+
+- **DealerAI** — an AI sales-assistant concept for automotive dealerships, focused on lead conversations, qualification and showroom-visit booking.
+- **RealEstateAI** — an AI automation concept for real estate workflows.
+
+Both are works in progress.
+
+## Technologies & tools
+
+Python · Java · GitHub · OpenAI · Supabase · n8n · Lovable · Apify
+
+## Connect
+
+- **GitHub:** [@badrisn06](https://github.com/badrisn06)
+- **Based in:** Hyderabad, India
+
+---
+
+*Building, learning and improving — one project at a time.*
